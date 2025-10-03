@@ -1,0 +1,23 @@
+* {
+    font-family: "Roboto";
+}
+.nav-tabs .nav-link.active {
+    color: blue;
+    border: none;
+}
+.nav-tabs .nav-link {
+    color: gray;
+    border: none;
+}
+#nav-row-tab:hover {
+    border-color: transparent;
+}
+#nav-grid-tab:hover {
+    border-color: transparent;
+}
+#nav-tab {
+    border-color: transparent;
+}
+.image-square {
+    aspect-ratio: 1/1;
+}

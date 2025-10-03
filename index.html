@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Instagram</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="bg-light">
+    <div class="container p-3 bg-light">
+        <div class="row justify-content-between">
+            <div class="col-5 fs-4 ps-5 pt-3">
+                <i class="fa-brands fa-instagram"></i>Instagram
+            </div>
+            <div class="col-5 fs-4 ps-5 pt-3">
+                <div class="d-flex flex-row justify-content-end">
+                    <button type="button" class="btn btn-success me-4 pb-2" data-bs-toggle="modal"
+                        data-bs-target="#createPostModal">
+                        Create a new post
+                    </button>
+                    <div class="modal fade" id="createPostModal" tabindex="-1" aria-labelledby="exampleModalLabel"
+                        aria-hidden="true">
+                        <div class="modal-dialog">
+                            <div class="modal-content">
+                                <div class="modal-header">
+                                    <h1 class="modal-title fs-5" id="exampleModalLabel">Create a new post</h1>
+                                    <button type="button" class="btn-close" data-bs-dismiss="modal"
+                                        aria-label="Close"></button>
+                                </div>
+                                <div class="modal-body">
+                                    <div class="mb-3">
+                                        <label for="message-text" class="col-form-label fs-5">Caption:</label>
+                                        <textarea class="form-control" id="message-text"
+                                            placeholder="Add the caption of your post here"></textarea>
+                                    </div>
+                                    <button type="button" class="btn btn-light">
+                                        <i class="fa-solid fa-camera"></i>
+                                    </button>
+                                    <button type="button" class="btn btn-light">
+                                        <i class="fa-solid fa-location-dot"></i>
+                                    </button>
+                                </div>
+                                <div class="modal-footer">
+                                    <button type="button" class="btn btn-secondary"
+                                        data-bs-dismiss="modal">Close</button>
+                                    <button type="button" class="btn btn-success">Publish</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="dropdown pe-4">
+                        <button class="btn btn-secondary dropdown-toggle" type="button" data-bs-toggle="dropdown"
+                            aria-expanded="false">
+                            <i class="fa-solid fa-gear"></i>
+                        </button>
+                        <ul class="dropdown-menu dropdown-menu-end">
+                            <li><a class="dropdown-item" href="#">Profile</a></li>
+                            <li><a class="dropdown-item" href="#">Accesibility</a></li>
+                            <li><a class="dropdown-item" href="#">Privacy and Data</a></li>
+                            <li>
+                                <hr class="dropdown-divider">
+                            </li>
+                            <li><a class="dropdown-item text-danger" href="#">Log out</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="row justify-content-center mt-5 bg-white">
+            <div class="col-12">
+                <nav>
+                    <div class="nav nav-tabs justify-content-center" id="nav-tab" role="tablist">
+                        <button class="nav-link active" id="nav-grid-tab" data-bs-toggle="tab"
+                            data-bs-target="#nav-grid" type="button" role="tab" aria-controls="nav-grid"
+                            aria-selected="true"><i class="fa-solid fa-table-cells fs-4 grid-button"></i></button>
+                        <button class="nav-link" id="nav-row-tab" data-bs-toggle="tab" data-bs-target="#nav-row"
+                            type="button" role="tab" aria-controls="nav-row" aria-selected="false"><i
+                                class="fa-solid fa-square fs-4 square-button"></i></button>
+                    </div>
+                </nav>
+                <div class="tab-content" id="nav-tabContent">
+                    <div class="tab-pane fade show active" id="nav-grid" role="tabpanel" aria-labelledby="nav-grid-tab"
+                        tabindex="0">
+                        <div class="row justify-content-between mt-1 g-2">
+                            <div class="col-12 col-md-4  ">
+                                <img src="https://thewanderlustrose.com/wp-content/uploads/2020/04/Screenshot-2020-04-07-at-7.44.25-.png"
+                                    class="img-fluid h-100 image-square">
+                            </div>
+                            <div class="col-12 col-md-4">
+                                <img src="https://assets.tommackie.com/wp-content/uploads/2021/05/25133414/170495-2.jpg"
+                                    class="img-fluid h-100 image-square">
+                            </div>
+                            <div class="col-12 col-md-4">
+                                <img src="https://121clicks.com/wp-content/uploads/2025/05/stunning-lanscape-photography-featured.jpg"
+                                    class="img-fluid h-100 image-square">
+                            </div>
+
+                            <div class="col-12 col-md-4  ">
+                                <img src="https://media.istockphoto.com/id/1193723594/photo/fujiyoshida-japan-at-chureito-pagoda-and-mt-fuji-in-the-spring-with-cherry-blossoms.jpg?s=612x612&w=0&k=20&c=O5Oy6Bxa7rJs6eqVu4h85OxDd-yBnUVfJ_cAyt5P6iY="
+                                    class="object-fit-cover w-100 h-100 image-square">
+                            </div>
+                            <div class="col-12 col-md-4 ">
+                                <img src="https://hips.hearstapps.com/clv.h-cdn.co/assets/16/18/gettyimages-586890581.jpg?crop=0.668xw:1.00xh;0.219xw,0"
+                                    class="object-fit-cover w-100 h-100 image-square">
+                            </div>
+                            <div class="col-12 col-md-4 ">
+                                <img src="https://images.pexels.com/photos/2071882/pexels-photo-2071882.jpeg?auto=compress&cs=tinysrgb&dpr=1&w=500"
+                                    class="img-fluid object-fit-cover w-100 h-100 image-square">
+                            </div>
+
+
+                            <div class="col-12 col-md-4">
+                                <img src="https://t4.ftcdn.net/jpg/02/03/51/79/360_F_203517987_aw4LW9Z37enxAuMFojbtHoYEi5k0vCvL.jpg"
+                                    class="object-fit-cover h-100 w-100 image-square">
+                            </div>
+                            <div class="col-12 col-md-4 ">
+                                <img src="https://static.toiimg.com/photo/msid-80249416,width-96,height-65.cms"
+                                    class="img-fluid h-100 w-100 object-fit-cover image-square">
+                            </div>
+                            <div class="col-12 col-md-4 ">
+                                <img src="https://media.istockphoto.com/id/475903022/photo/tropical-paradise-beach.jpg?s=612x612&w=0&k=20&c=0ORMXgxXe596w9f2EotDqQtBvrlsljY6OdCuW6CtuLQ="
+                                    class="img-fluid h-100 object-fit-cover image-square">
+                            </div>
+                        </div>
+
+                    </div>
+                    <div class="tab-pane fade" id="nav-row" role="tabpanel" aria-labelledby="nav-row-tab" tabindex="0">
+                        <div class="row justify-content-center mt-3">
+                            <div class="col-6">
+                                <div class="border rounded">
+                                    <div class="row justify-content-between">
+                                        <h3 class="post-header col-8 ps-4 pt-2">Beautiful landscape!!</h3>
+                                        <p class="justify-content-end col-2 text-end mt-3 me-3">10/02</p>
+                                    </div>
+                                    <img src="https://thewanderlustrose.com/wp-content/uploads/2020/04/Screenshot-2020-04-07-at-7.44.25-.png"
+                                        class="object-fit-cover w-100">
+                                    <h6 class="post-footer pt-3 ps-3">6969 Likes</h6>
+                                    <p class="ps-3 pt-0 pb-3">This is an example of a very good photo you can post on
+                                        instagram</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="row justify-content-center mt-3">
+                            <div class="col-6">
+                                <div class="border rounded">
+                                    <div class="row justify-content-between">
+                                        <h3 class="post-header col-8 ps-4 pt-2">Mount Fuji</h3>
+                                        <p class="justify-content-end col-2 text-end mt-3 me-3">09/01</p>
+                                    </div>
+                                    <img src="https://media.istockphoto.com/id/1193723594/photo/fujiyoshida-japan-at-chureito-pagoda-and-mt-fuji-in-the-spring-with-cherry-blossoms.jpg?s=612x612&w=0&k=20&c=O5Oy6Bxa7rJs6eqVu4h85OxDd-yBnUVfJ_cAyt5P6iY="
+                                        class="object-fit-cover w-100">
+                                    <h6 class="post-footer pt-3 ps-3">6969 Likes</h6>
+                                    <p class="ps-3 pt-0 pb-3">This is an example of a very good photo you can post on
+                                        instagram</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="row justify-content-center mt-3">
+                            <div class="col-6">
+                                <div class="border rounded">
+                                    <div class="row justify-content-between">
+                                        <h3 class="post-header col-8 ps-4 pt-2">Buddha Statue in India</h3>
+                                        <p class="justify-content-end col-2 text-end mt-3 me-3">06/27</p>
+                                    </div>
+                                    <img src="https://static.toiimg.com/photo/msid-80249416,width-96,height-65.cms"
+                                        class="object-fit-cover w-100">
+                                    <h6 class="post-footer pt-3 ps-3">6969 Likes</h6>
+                                    <p class="ps-3 pt-0 pb-3">This is an example of a very good photo you can post on
+                                        instagram</p>
+                                </div>
+                            </div>
+                        </div>
+
+
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+</body>
+
+</html>
